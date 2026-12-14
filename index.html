@@ -5,12 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hameed Khan | Shopify Store Design and Meta and TikTok Ads</title>
 <meta name="description" content="Hameed Khan designs and optimizes Shopify stores, researches products and competitors, and tests products with Meta Ads and TikTok Ads campaigns.">
-<meta name="theme-color" content="#0e5a47">
+<meta name="theme-color" content="#5b21d6">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Hameed Khan | Shopify Stores and Paid Ads">
 <meta property="og:description" content="Shopify store design, product and competitor research, and Meta and TikTok ad testing from one person.">
-<meta name="twitter:card" content="summary">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e5a47'/%3E%3Cpath d='M20 18v28M44 18v28M20 32h24' stroke='%23fff' stroke-width='6' stroke-linecap='square' fill='none'/%3E%3C/svg%3E">
+<meta property="og:url" content="https://hameed.website/">
+<meta property="og:image" content="https://hameed.website/media/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hameed.website/media/og-image.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%235b21d6'/%3E%3Cpath d='M20 18v28M44 18v28M20 32h24' stroke='%23fff' stroke-width='6' stroke-linecap='square' fill='none'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Instrument+Sans:wght@400;500;600&display=swap">
@@ -20,14 +25,17 @@
      generous space between sections. */
   :root {
     --bg: #ffffff;
-    --alt: #f4f6f3;
+    --alt: #f6f3fe;
     --ink: #141a22;
     --muted: #4d5a69;
-    --line: #dfe3e8;
-    --accent: #0e5a47;
-    --accent-dark: #0a4638;
-    --accent-soft: #e4efea;
-    --live: #1b7350;
+    --line: #e4def3;
+    --accent: #5b21d6;
+    --accent-dark: #4514a8;
+    --accent-soft: #efe8fd;
+    --pink: #e0367a;
+    --deep: #130a26;
+    --grad: linear-gradient(135deg, #6d28d9 0%, #5b21d6 45%, #c026d3 100%);
+    --live: #16a34a;
     --on-accent: #ffffff;
     --on-accent-muted: rgba(255, 255, 255, 0.84);
     --shadow: 0 1px 2px rgba(20, 26, 34, 0.06), 0 16px 32px -20px rgba(20, 26, 34, 0.22);
@@ -111,7 +119,7 @@
   .svc > :nth-child(2) { grid-column: span 5; }
   .svc > :nth-child(3), .svc > :nth-child(4), .svc > :nth-child(5) { grid-column: span 4; }
   .svc > :nth-child(6) { grid-column: 1 / -1; }
-  .card.feature, section.alt .card.feature { background: var(--accent); border-color: var(--accent); color: var(--on-accent); padding: 40px; }
+  .card.feature, section.alt .card.feature { background: var(--grad); border-color: var(--accent); color: var(--on-accent); padding: 40px; }
   .card.feature:hover, section.alt .card.feature:hover { border-color: var(--accent-dark); }
   .card.feature > p { color: var(--on-accent-muted); }
   .card.feature .list li::before { background: #fff; }
@@ -157,7 +165,54 @@
   footer { padding-block: 32px; color: var(--muted); font-size: 14px; }
   footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; }
 
+  /* brand mark in the header */
+  .brand { display: inline-flex; align-items: center; gap: 10px; }
+  .brand .mark { width: 30px; height: 30px; border-radius: 9px; background: var(--grad); display: grid; place-items: center; color: #fff; font-size: 15px; font-weight: 800; }
+  .brand small { font-family: var(--font); font-size: 12px; font-weight: 600; color: var(--accent); background: var(--accent-soft); padding: 2px 8px; border-radius: 999px; letter-spacing: 0; }
+
+  /* dark, coloured hero */
+  .hero { background: radial-gradient(900px 520px at 88% -10%, rgba(124, 58, 237, 0.55), transparent 70%), radial-gradient(760px 460px at -8% 112%, rgba(224, 54, 122, 0.38), transparent 70%), var(--deep); color: #fff; }
+  .hero .status { color: rgba(255, 255, 255, 0.78); }
+  .hero .status::before { background: #3ddc84; box-shadow: 0 0 0 4px rgba(61, 220, 132, 0.18); }
+  .hero h1 em { font-style: normal; background: linear-gradient(90deg, #c4b5fd, #f0abfc); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .hero .lede { color: rgba(255, 255, 255, 0.78); }
+  .hero .btn.primary { background: #fff; color: var(--deep); border-color: #fff; }
+  .hero .btn.primary:hover { background: #ede9fe; border-color: #ede9fe; }
+  .hero .btn.outline { color: #fff; border-color: rgba(255, 255, 255, 0.45); }
+  .hero .btn.outline:hover { background: rgba(255, 255, 255, 0.12); color: #fff; }
+  .hero .facts { background: rgba(255, 255, 255, 0.06); border-color: rgba(255, 255, 255, 0.14); box-shadow: none; }
+  .hero .facts div { border-color: rgba(255, 255, 255, 0.12); }
+  .hero .facts dt { color: #c4b5fd; }
+  .hero a:focus-visible { outline-color: #fff; }
+
+  /* social icon row */
+  .socials { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+  .socials a { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; color: var(--accent); background: var(--accent-soft); border: 1px solid transparent; transition: transform 0.15s, background 0.15s, color 0.15s; }
+  .socials a:hover { transform: translateY(-2px); background: var(--accent); color: #fff; }
+  .socials svg { width: 20px; height: 20px; }
+  .hero .socials a { color: #fff; background: rgba(255, 255, 255, 0.1); border-color: rgba(255, 255, 255, 0.16); }
+  .hero .socials a:hover { background: #fff; color: var(--accent); }
+  .socials-label { margin-top: 32px; font-size: 12px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(255, 255, 255, 0.6); }
+
+  /* featured redesign video */
+  .showcase { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: 40px; align-items: center; margin-bottom: 24px; padding: 28px; border-radius: 24px; background: var(--deep); color: #fff; }
+  .showcase video { width: 100%; aspect-ratio: 16 / 9; display: block; border-radius: 14px; background: #000; box-shadow: 0 24px 48px -24px rgba(0, 0, 0, 0.7); }
+  .showcase .tag { display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; padding: 4px 10px; border-radius: 999px; background: var(--grad); }
+  .showcase h3 { margin-top: 16px; font-size: 28px; }
+  .showcase p { margin-top: 12px; color: rgba(255, 255, 255, 0.76); }
+  .showcase .list li::before { background: #c4b5fd; }
+  .showcase .btn { margin-top: 24px; background: #fff; color: var(--deep); border-color: #fff; }
+
+  /* footer */
+  footer { background: var(--deep); color: rgba(255, 255, 255, 0.7); padding-block: 40px; }
+  footer .wrap { align-items: center; }
+  footer .socials { margin-top: 0; }
+  footer .socials a { color: #fff; background: rgba(255, 255, 255, 0.08); width: 40px; height: 40px; }
+  footer .socials a:hover { background: #fff; color: var(--accent); }
+  footer strong { color: #fff; }
+
   @media (max-width: 900px) {
+    .showcase { grid-template-columns: minmax(0, 1fr); gap: 24px; padding: 20px; }
     .hero { padding-block: 72px 80px; }
     .hero .wrap { grid-template-columns: minmax(0, 1fr); gap: 16px; }
     .facts { margin-top: 24px; }
@@ -185,17 +240,28 @@
   }
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
-    .btn, .card, .copy { transition: none; }
-    .card:hover, .btn.primary:hover { transform: none; }
+    .btn, .card, .copy, .socials a { transition: none; }
+    .card:hover, .btn.primary:hover, .socials a:hover { transform: none; }
   }
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.3" fill="currentColor"/></symbol>
+  <symbol id="i-tt" viewBox="0 0 24 24"><path fill="currentColor" d="M14 3h3a4 4 0 0 0 4 4v3a7 7 0 0 1-4-1.3V15a6 6 0 1 1-6-6v3.2a2.8 2.8 0 1 0 3 2.8V3z"/></symbol>
+  <symbol id="i-th" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M17.6 8.4C16.7 5.6 14.6 4 12 4 7.7 4 5 7.2 5 12s2.7 8 7 8c3.4 0 6-2 6-5 0-2.6-2-4-5-4-2.2 0-3.5 1.1-3.5 2.6 0 1.4 1.2 2.4 2.8 2.4 2.6 0 3.9-2 3.9-5.5"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M11 20.5l1.7-7.2M9.6 10.6c0-2.1 1.5-3.4 3.3-3.4 1.9 0 3.1 1.3 3.1 3 0 2.3-1.4 4.1-3.2 4.1-1 0-1.7-.6-1.5-1.6"/></symbol>
+  <symbol id="i-in" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M8 11v6M12 17v-6M12 13.5a2.5 2.5 0 0 1 5 0V17"/><circle cx="8" cy="7.8" r="1.2" fill="currentColor"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 20l1.4-4.1A8 8 0 1 1 8.2 18.7z"/><path fill="currentColor" d="M9.2 8.6c.3-.6.7-.6 1-.6l1 2.2-.8 1a4.4 4.4 0 0 0 2.2 2.2l1-.8 2.2 1c0 .4-.1.8-.7 1.1-2.9 1.2-6.9-2.7-5.9-6.1z"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7M3 12.5h18"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 7l8 6 8-6"/></symbol>
+</svg>
+
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#top">Hameed Khan</a>
+    <a class="brand" href="#top"><span class="mark" aria-hidden="true">B</span>Hameed Khan <small>Beautech</small></a>
     <nav class="nav" aria-label="Sections">
       <a href="#services">Services</a>
       <a href="#advertising">Meta and TikTok Ads</a>
@@ -212,14 +278,26 @@
     <div class="wrap">
       <div>
         <p class="status">Taking on new Shopify and ad projects</p>
-        <h1>I build Shopify stores and run the ads that test them.</h1>
-        <p class="lede">I'm Hameed. I design and tidy up Shopify stores, dig into products and competitors, and test ideas with Meta and TikTok ads. Because one person handles both the store and the ads, the two actually work together.</p>
+        <h1>I build Shopify stores that <em>actually sell</em>, and run the ads that test them.</h1>
+        <p class="lede">I'm Hameed, founder of Beautech, an e-commerce services agency. I design and tidy up Shopify stores, dig into products and competitors, and test ideas with Meta and TikTok ads. Because one person handles both the store and the ads, the two actually work together.</p>
         <div class="actions">
           <a class="btn primary" href="https://wa.me/message/3HPNKBRLNPNHC1" target="_blank" rel="noopener">Get a quote on WhatsApp</a>
-          <a class="btn outline" href="https://www.upwork.com/freelancers/~01d20e51a207d541e6?mp_source=share" target="_blank" rel="noopener">See my Upwork profile</a>
+          <a class="btn outline" href="#work">See a store redesign</a>
+        </div>
+        <p class="socials-label">Follow Beautech</p>
+        <div class="socials">
+          <a href="https://www.instagram.com/beautech_agency" target="_blank" rel="noopener" aria-label="Beautech on Instagram" title="Beautech on Instagram"><svg aria-hidden="true"><use href="#i-ig"/></svg></a>
+          <a href="https://www.tiktok.com/@beautechagency" target="_blank" rel="noopener" aria-label="Beautech on TikTok" title="Beautech on TikTok"><svg aria-hidden="true"><use href="#i-tt"/></svg></a>
+          <a href="https://www.threads.com/@beautech_agency" target="_blank" rel="noopener" aria-label="Beautech on Threads" title="Beautech on Threads"><svg aria-hidden="true"><use href="#i-th"/></svg></a>
+          <a href="https://www.pinterest.com/hameedkhancontent" target="_blank" rel="noopener" aria-label="Beautech on Pinterest" title="Beautech on Pinterest"><svg aria-hidden="true"><use href="#i-pin"/></svg></a>
+          <a href="https://linkedin.com/in/hameed-codes" target="_blank" rel="noopener" aria-label="Hameed on LinkedIn" title="Hameed on LinkedIn"><svg aria-hidden="true"><use href="#i-in"/></svg></a>
+          <a href="https://wa.me/message/3HPNKBRLNPNHC1" target="_blank" rel="noopener" aria-label="Message on WhatsApp" title="Message on WhatsApp"><svg aria-hidden="true"><use href="#i-wa"/></svg></a>
+          <a href="https://www.upwork.com/freelancers/~01d20e51a207d541e6?mp_source=share" target="_blank" rel="noopener" aria-label="Hameed on Upwork" title="Hameed on Upwork"><svg aria-hidden="true"><use href="#i-up"/></svg></a>
+          <a href="mailto:hameed.codes@gmail.com" aria-label="Email Hameed" title="Email Hameed"><svg aria-hidden="true"><use href="#i-mail"/></svg></a>
         </div>
       </div>
       <dl class="facts">
+        <div><dt>Agency</dt><dd>Beautech, e-commerce services</dd></div>
         <div><dt>Focus</dt><dd>Shopify, product research, Meta Ads, TikTok Ads</dd></div>
         <div><dt>Currently working with</dt><dd>Phonecase.pk and Degionix</dd></div>
         <div><dt>Location</dt><dd>Islamabad / Peshawar, Pakistan</dd></div>
@@ -361,6 +439,18 @@
         <p class="eyebrow">Projects</p>
         <h2>Store builds and ad tests</h2>
       </div>
+      <article class="showcase">
+        <video controls playsinline preload="metadata" poster="media/store-redesign-cover.jpg" aria-label="Shopify store redesign, before and after">
+          <source src="media/store-redesign-before-after.mp4" type="video/mp4">
+        </video>
+        <div>
+          <span class="tag">Featured redesign</span>
+          <h3>Football kit store: before vs after</h3>
+          <p>A generic Shopify store rebuilt into a bold, brand-led shop that makes browsing and buying quicker.</p>
+          <ul class="list"><li>Cinematic hero slider</li><li>Smart category filters</li><li>Clean product grid with clear prices</li><li>Shoppable video reels inside the store</li></ul>
+          <a class="btn" href="https://wa.me/message/3HPNKBRLNPNHC1" target="_blank" rel="noopener">Get your store redesigned</a>
+        </div>
+      </article>
       <div class="grid g2">
         <article class="card">
           <h3>Shopify store projects</h3>
@@ -500,7 +590,27 @@
         </div>
         <div class="row">
           <span class="label">Instagram</span>
-          <a class="val" href="https://www.instagram.com/ohhameed" target="_blank" rel="noopener">instagram.com/ohhameed</a>
+          <a class="val" href="https://www.instagram.com/beautech_agency" target="_blank" rel="noopener">@beautech_agency</a>
+          <span></span>
+        </div>
+        <div class="row">
+          <span class="label">TikTok</span>
+          <a class="val" href="https://www.tiktok.com/@beautechagency" target="_blank" rel="noopener">@beautechagency</a>
+          <span></span>
+        </div>
+        <div class="row">
+          <span class="label">Threads</span>
+          <a class="val" href="https://www.threads.com/@beautech_agency" target="_blank" rel="noopener">@beautech_agency</a>
+          <span></span>
+        </div>
+        <div class="row">
+          <span class="label">Pinterest</span>
+          <a class="val" href="https://www.pinterest.com/hameedkhancontent" target="_blank" rel="noopener">pinterest.com/hameedkhancontent</a>
+          <span></span>
+        </div>
+        <div class="row">
+          <span class="label">Personal IG</span>
+          <a class="val" href="https://www.instagram.com/ohhameed" target="_blank" rel="noopener">@ohhameed</a>
           <span></span>
         </div>
         <div class="row">
@@ -514,7 +624,19 @@
 </main>
 
 <footer>
-  <div class="wrap"><span>Hameed Khan. Shopify stores and paid advertising.</span><span>Islamabad / Peshawar, Pakistan</span></div>
+  <div class="wrap">
+    <span><strong>Beautech</strong> by Hameed Khan. Shopify stores and paid advertising. Islamabad / Peshawar, Pakistan</span>
+    <div class="socials">
+          <a href="https://www.instagram.com/beautech_agency" target="_blank" rel="noopener" aria-label="Beautech on Instagram" title="Beautech on Instagram"><svg aria-hidden="true"><use href="#i-ig"/></svg></a>
+          <a href="https://www.tiktok.com/@beautechagency" target="_blank" rel="noopener" aria-label="Beautech on TikTok" title="Beautech on TikTok"><svg aria-hidden="true"><use href="#i-tt"/></svg></a>
+          <a href="https://www.threads.com/@beautech_agency" target="_blank" rel="noopener" aria-label="Beautech on Threads" title="Beautech on Threads"><svg aria-hidden="true"><use href="#i-th"/></svg></a>
+          <a href="https://www.pinterest.com/hameedkhancontent" target="_blank" rel="noopener" aria-label="Beautech on Pinterest" title="Beautech on Pinterest"><svg aria-hidden="true"><use href="#i-pin"/></svg></a>
+          <a href="https://linkedin.com/in/hameed-codes" target="_blank" rel="noopener" aria-label="Hameed on LinkedIn" title="Hameed on LinkedIn"><svg aria-hidden="true"><use href="#i-in"/></svg></a>
+          <a href="https://wa.me/message/3HPNKBRLNPNHC1" target="_blank" rel="noopener" aria-label="Message on WhatsApp" title="Message on WhatsApp"><svg aria-hidden="true"><use href="#i-wa"/></svg></a>
+          <a href="https://www.upwork.com/freelancers/~01d20e51a207d541e6?mp_source=share" target="_blank" rel="noopener" aria-label="Hameed on Upwork" title="Hameed on Upwork"><svg aria-hidden="true"><use href="#i-up"/></svg></a>
+          <a href="mailto:hameed.codes@gmail.com" aria-label="Email Hameed" title="Email Hameed"><svg aria-hidden="true"><use href="#i-mail"/></svg></a>
+        </div>
+  </div>
 </footer>
 
 <script>
