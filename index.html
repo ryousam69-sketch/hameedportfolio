@@ -205,7 +205,8 @@
   /* portfolio project cards */
   .projects { margin-bottom: 24px; }
   .project { padding: 0; overflow: hidden; display: flex; flex-direction: column; }
-  .project img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; border-bottom: 1px solid var(--line); }
+  .project img, .project video { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; border-bottom: 1px solid var(--line); }
+  .project video { background: #1d2b24; height: auto; }
   .project .body { padding: 28px 32px 32px; display: flex; flex-direction: column; flex: 1; }
   .project .body .tags { margin-top: 16px; }
   .project .body .link { margin-top: auto; padding-top: 20px; }
@@ -460,6 +461,24 @@
         </div>
       </article>
       <div class="grid g2 projects">
+        <article class="card project">
+          <video controls playsinline preload="none" poster="media/versano-store.jpg" aria-label="Scroll-through of the Versano Vintage store"><source src="media/versano-store.mp4" type="video/mp4"></video>
+          <div class="body">
+            <h3>Versano Vintage: WordPress wholesale store</h3>
+            <p>A WooCommerce store for a vintage clothing wholesaler, with brand collections, bulk bundle categories, per-piece pricing, reviews and a WhatsApp quote flow.</p>
+            <ul class="tags"><li>WordPress</li><li>WooCommerce</li><li>Store design</li><li>Wholesale</li></ul>
+            <a class="link" href="https://versanovintage.com/" target="_blank" rel="noopener">Visit versanovintage.com &rarr;</a>
+          </div>
+        </article>
+        <article class="card project">
+          <video controls playsinline preload="none" poster="media/garnitt-store.jpg" aria-label="Scroll-through of the Garnitt fashion store"><source src="media/garnitt-store.mp4" type="video/mp4"></video>
+          <div class="body">
+            <h3>Garnitt: fashion store</h3>
+            <p>An editorial fashion store with lifestyle banners, men's and women's collections, shop-by-brand, a trust bar for shipping and returns, and app download links.</p>
+            <ul class="tags"><li>E-commerce design</li><li>Fashion</li><li>Collections</li><li>Store setup</li></ul>
+            <a class="link" href="https://garnitt.com/" target="_blank" rel="noopener">Visit garnitt.com &rarr;</a>
+          </div>
+        </article>
         <article class="card project">
           <img src="media/kbeauty-store.jpg" alt="K-beauty Shopify store with Makeup, Dr. Ceuracle and Dr. Althea collections and discounted skincare products" width="1000" height="750" loading="lazy">
           <div class="body">
