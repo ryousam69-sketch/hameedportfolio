@@ -202,6 +202,14 @@
   .showcase .list li::before { background: var(--sage); }
   .showcase .btn { margin-top: 24px; background: #fff; color: var(--deep); border-color: #fff; }
 
+  /* portfolio project cards */
+  .projects { margin-bottom: 24px; }
+  .project { padding: 0; overflow: hidden; display: flex; flex-direction: column; }
+  .project img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; border-bottom: 1px solid var(--line); }
+  .project .body { padding: 28px 32px 32px; display: flex; flex-direction: column; flex: 1; }
+  .project .body .tags { margin-top: 16px; }
+  .project .body .link { margin-top: auto; padding-top: 20px; }
+
   /* footer */
   footer { background: var(--deep); color: rgba(255, 255, 255, 0.7); padding-block: 40px; }
   footer .wrap { align-items: center; }
@@ -451,6 +459,26 @@
           <a class="btn" href="https://wa.me/message/3HPNKBRLNPNHC1" target="_blank" rel="noopener">Get your store redesigned</a>
         </div>
       </article>
+      <div class="grid g2 projects">
+        <article class="card project">
+          <img src="media/kbeauty-store.jpg" alt="K-beauty Shopify store with Makeup, Dr. Ceuracle and Dr. Althea collections and discounted skincare products" width="1000" height="750" loading="lazy">
+          <div class="body">
+            <h3>K-Beauty Shopify store: build, optimization and ads</h3>
+            <p>A Korean skincare and makeup store built on Shopify, with brand collections, sale badges on products, and Instagram ad campaigns to bring in buyers.</p>
+            <ul class="tags"><li>Shopify development</li><li>Store optimization</li><li>Instagram ad campaign</li></ul>
+            <a class="link" href="https://www.upwork.com/freelancers/~01d20e51a207d541e6?mp_source=share" target="_blank" rel="noopener">View on Upwork &rarr;</a>
+          </div>
+        </article>
+        <article class="card project">
+          <img src="media/uzenia-store.jpg" alt="Uzenia jewelry store homepage with the headline The Elegance You Can Wear and a Shop Now button" width="1000" height="750" loading="lazy">
+          <div class="body">
+            <h3>Uzenia: Shopify store for a jewelry brand</h3>
+            <p>An elegant Shopify store for a jewelry brand, with a free-delivery bar, a lifestyle hero and a best-sellers section for necklaces and rings.</p>
+            <ul class="tags"><li>Shopify</li><li>Shopify development</li><li>Store design</li></ul>
+            <a class="link" href="https://www.upwork.com/freelancers/~01d20e51a207d541e6?mp_source=share" target="_blank" rel="noopener">View on Upwork &rarr;</a>
+          </div>
+        </article>
+      </div>
       <div class="grid g2">
         <article class="card">
           <h3>Shopify store projects</h3>
