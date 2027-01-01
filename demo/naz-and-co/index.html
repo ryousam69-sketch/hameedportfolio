@@ -190,7 +190,8 @@ const SP=[["eye25",62,8,40,8],["fix",91,13,86,11],["mousse",41.5,62,11.5,62],["l
 const spots=()=>{const n=nar();if(n===was)return;was=n;$('spots').innerHTML=SP.map(([k,a,b,c,d])=>`<button type="button" class="spot" data-go="item-${k}" style="left:${n?c:a}%;top:${n?d:b}%" aria-label="${H(P[k].n)}, ${R(P[k].p)}">${R(P[k].p)}</button>`).join('');menu(false)};
 const menu=o=>{$('nav').classList.toggle('on',o);$('menub').setAttribute('aria-expanded',o);$('menub').textContent=o?'Close':'Menu'};
 // Some app windows crop the page instead of narrowing it. Lay the page out for the part that can be seen.
-const look=new IntersectionObserver(([e])=>{const v=Math.round(e.intersectionRect.width),d=document.documentElement;if(v>200&&e.intersectionRect.left<2&&v<innerWidth-2)d.style.setProperty('--vis',v+'px');else if(v>=innerWidth-2)d.style.removeProperty('--vis')},{threshold:[...Array(101)].map((_,i)=>i/100)});look.observe($('eye'));
+const look=new IntersectionObserver(es=>{const e=es.at(-1),v=Math.round(e.intersectionRect.width),full=e.boundingClientRect.width,d=document.documentElement;if(v>200&&e.intersectionRect.left<2&&v<full-4)d.style.setProperty('--vis',v+'px');else d.style.removeProperty('--vis')},{threshold:[...Array(101)].map((_,i)=>i/100)});look.observe($('eye'));
+addEventListener('resize',()=>{document.documentElement.style.removeProperty('--vis');look.unobserve($('eye'));look.observe($('eye'))});
 new ResizeObserver(spots).observe(app);spots();
 let cart=[],f={c:'',b:7500},cur=null,sel={},qty=1,order=null;
 try{cart=JSON.parse(sessionStorage.nazdemo||'[]').filter(l=>P[l.k]&&l.q>0)}catch(e){}
